@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO 基础标签 -->
+    <title>smallpuptraining.com - Expert Training Guide for Small Breed Dogs</title>
+    <meta name="description" content="Your ultimate guide to training small breed dogs. Expert tips for potty training, obedience, behavior correction, and breed-specific training for Chihuahuas, Yorkies, French Bulldogs, and more.">
+    <meta name="keywords" content="small dog training, small breed dog training, chihuahua training, yorkie training, french bulldog training, potty training small dogs, dog training tips, puppy training">
+    <meta name="author" content="smallpuptraining.com">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Expert Training Guide for Small Breed Dogs">
+    <meta property="og:description" content="Complete training guides, behavior tips, and breed-specific advice for your small breed dog.">
+    <meta property="og:url" content="https://smallpuptraining.com">
+    <meta property="og:site_name" content="smallpuptraining.com">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Expert Training Guide for Small Breed Dogs">
+    <meta name="twitter:description" content="Complete training guides, behavior tips, and breed-specific advice for your small breed dog.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://smallpuptraining.com">
+    
+    <!-- 样式表 -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- 结构化数据 - Organization -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "smallpuptraining.com",
+        "url": "https://smallpuptraining.com",
+        "description": "Expert training guide for small breed dogs",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://smallpuptraining.com/guides.html?search={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <!-- Logo SVG - Dog Paw -->
+                <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+                    <ellipse cx="18" cy="22" rx="8" ry="7" fill="url(#pawGrad)"/>
+                    <circle cx="10" cy="14" r="4" fill="url(#pawGrad)"/>
+                    <circle cx="26" cy="14" r="4" fill="url(#pawGrad)"/>
+                    <circle cx="14" cy="10" r="3" fill="url(#pawGrad)"/>
+                    <circle cx="22" cy="10" r="3" fill="url(#pawGrad)"/>
+                    <defs>
+                        <linearGradient id="pawGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#D4763C"/>
+                            <stop offset="100%" style="stop-color:#E8836B"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>smallpuptraining</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="guides.html">Guides</a></li>
+                <li><a href="guides.html#breed-specific">Breeds</a></li>
+                <li><a href="guides.html#training-gear">Gear</a></li>
+            </ul>
+            
+            <!-- 汉堡菜单按钮 -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Train Your Small Dog Like a Pro</h1>
+                <p class="subtitle">Expert training guides, breed-specific tips, and behavioral solutions for small breed dogs. From Chihuahuas to Yorkies, we've got your training journey covered.</p>
+                
+                <!-- 搜索框 -->
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search training guides (e.g., crate training)..." aria-label="Search guides">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分类导航 -->
+    <div class="categories-bar">
+        <div class="container">
+            <ul class="categories-list">
+                <li><a href="guides.html" class="active">All Guides</a></li>
+                <li><a href="guides.html#basic-training">Basic Training</a></li>
+                <li><a href="guides.html#behavior">Behavior</a></li>
+                <li><a href="guides.html#puppy-training">Puppy Training</a></li>
+                <li><a href="guides.html#breed-specific">Breed-Specific</a></li>
+                <li><a href="guides.html#agility">Agility</a></li>
+                <li><a href="guides.html#health-wellness">Health & Wellness</a></li>
+                <li><a href="guides.html#training-gear">Training Gear</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Popular Guides -->
+    <section class="section" id="guides">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">🐾 Popular Training Guides</h2>
+                <p class="section-subtitle">Start with our most helpful training articles</p>
+            </div>
+            
+            <div class="guide-grid" id="popularGuides">
+                <!-- Guide cards will be rendered by JS -->
+            </div>
+            
+            <div class="text-center mt-xl">
+                <a href="guides.html" class="btn btn-primary">View All Guides →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Articles -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">📚 Latest Training Tips</h2>
+                <p class="section-subtitle">Fresh advice to help you and your small dog succeed</p>
+            </div>
+            
+            <div class="guide-list" id="latestGuides">
+                <!-- Guide cards will be rendered by JS -->
+            </div>
+            
+            <div class="text-center mt-xl">
+                <a href="guides.html" class="btn btn-secondary">Browse All Articles →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why smallpuptraining -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">💡 Why smallpuptraining.com?</h2>
+                <p class="section-subtitle">Everything you need for successful small dog training</p>
+            </div>
+            
+            <div class="guide-grid">
+                <div class="guide-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🎯</div>
+                    <h3>Breed-Specific</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">Training tips tailored for your breed's unique personality and needs</p>
+                </div>
+                
+                <div class="guide-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🏠</div>
+                    <h3>Apartment-Friendly</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">Training methods designed for small spaces and city living</p>
+                </div>
+                
+                <div class="guide-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🆓</div>
+                    <h3>100% Free</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">No paywalls, no signup required, just practical advice</p>
+                </div>
+                
+                <div class="guide-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🔬</div>
+                    <h3>Expert-Backed</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">Methods based on positive reinforcement and canine science</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cross-link Banner -->
+    <section class="section" style="background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 0;">
+                <h2 class="section-title" style="color: white;">Complete Your Pet Care Routine</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Don't forget nutrition! Check out our sister site for raw feeding guides</p>
+            </div>
+            <div class="text-center mt-xl">
+                <a href="https://rawdogfoodguide.com" target="_blank" class="btn btn-secondary" style="background: white; border-color: white;">
+                    Visit rawdogfoodguide.com →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="guides.html">All Guides</a></li>
+                        <li><a href="guides.html#basic-training">Basic Training</a></li>
+                        <li><a href="guides.html#behavior">Behavior</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Popular Breeds</h4>
+                    <ul>
+                        <li><a href="guides/train-chihuahua.html">Chihuahua</a></li>
+                        <li><a href="guides/yorkshire-terrier-training.html">Yorkshire Terrier</a></li>
+                        <li><a href="guides/pomeranian-training.html">Pomeranian</a></li>
+                        <li><a href="guides/french-bulldog-training.html">French Bulldog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="guides.html#puppy-training">Puppy Training</a></li>
+                        <li><a href="guides.html#breed-specific">Breed-Specific</a></li>
+                        <li><a href="guides.html#agility">Agility</a></li>
+                        <li><a href="guides.html#training-gear">Training Gear</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 smallpuptraining.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
